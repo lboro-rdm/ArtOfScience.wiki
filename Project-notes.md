@@ -1,3 +1,4 @@
+<p>2024-07-02: Idea - what about using the Figshare precoded widget? Could I manipulate that with Magick? 
 <p>2024-06-11: Deleted PythonInsteadOfMagick branch, reverted to observeEvent, created PythonInsteadOfMagick2, let's try this again... [11:19] Python isn't the answer. It's faster, but so fickle. It works, I save, it doesn't work. Back to basics. [14:14] Idea: how about saving as a smaller file? See this: https://stackoverflow.com/questions/29419461/image-file-compression-options-with-ggplot2/46692420
 <p>2024-06-10: slightly faster, but still too slow. Sliders do not appear to be working as expected. Idea from [Shiny in Production 2022: Chris Beeley](https://www.youtube.com/watch?v=YbmnoZRZEF4&list=PLbARZQfpqIKJ6Un06aThcKJC7eQMSgKRD&index=3) - change from Magick to Python? Tried it, broke it.
 <p>2024-06-07: test app on different pc to see if it runs faster
